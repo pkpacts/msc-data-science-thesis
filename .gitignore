@@ -1,0 +1,17 @@
+# Ignore Virtual Environments
+venv/
+env/
+.env
+
+# Ignore large data files (Upload these to Kaggle/Google Drive instead)
+*.csv
+*.xlsx
+datasets/
+
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+
+# Ignore Mac OS hidden files
+.DS_Store
