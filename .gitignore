@@ -4,8 +4,6 @@ env/
 .env
 
 # Ignore large data files (Upload these to Kaggle/Google Drive instead)
-*.csv
-*.xlsx
 datasets/
 
 
