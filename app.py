@@ -12,7 +12,6 @@ st.set_page_config(page_title="Olist Analytics Dashboard", page_icon="📦", lay
 st.title("📦 Olist E-Commerce Analytics Dashboard")
 st.markdown("### Master's Project: End-to-End Data Science Pipeline")
 st.markdown("---")
-
 # --- 2. DATA LOADING & ML TRAINING ---
 @st.cache_data
 def load_data():
